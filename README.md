@@ -1,6 +1,6 @@
 # The Digital Artisan
 
-[![Deploy to GitHub Pages](https://github.com/wilkerribeiro/chrono-granule/actions/workflows/deploy.yml/badge.svg)](https://github.com/wilkerribeiro/chrono-granule/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/wilkerHop/the-digital-artisan/actions/workflows/deploy.yml/badge.svg)](https://github.com/wilkerHop/the-digital-artisan/actions/workflows/deploy.yml)
 
 ## Description
 
@@ -8,7 +8,7 @@ A Neo-Brutalist redesign of "The Rust Filmmaker's & Rhetorician's Toolkit". This
 
 ## Live Demo
 
-Visit: https://wilkerribeiro.github.io/chrono-granule/
+Visit: https://wilkerHop.github.io/the-digital-artisan/
 
 ## Local Development
 
